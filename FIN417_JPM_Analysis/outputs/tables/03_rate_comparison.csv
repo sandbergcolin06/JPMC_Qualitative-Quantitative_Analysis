@@ -1,0 +1,4 @@
+indicator,entry_observation,entry_value_pct,end_observation,end_value_pct,change_bp
+DGS2,2026-10-05,4.84,2026-11-30,4.74,-10
+DGS10,2026-10-05,5.31,2026-11-30,4.93,-38
+10y_minus_2y,2026-10-05,0.47,2026-11-30,0.19,-28

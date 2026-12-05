@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+*.pyc
+.DS_Store
+# Private professor-supplied source CSVs (do not publish without permission)
+data/news_articles.csv
+data/news_ana.csv
+data/news_profile.csv
+# Instructor code included for local reference only; confirm permission before publishing.
+reference/edit_market_activity_screen.py

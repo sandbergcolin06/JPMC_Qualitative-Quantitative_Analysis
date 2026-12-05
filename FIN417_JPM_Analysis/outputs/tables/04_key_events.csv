@@ -1,0 +1,5 @@
+date,headline,sentiment,interpretation,same_day_jpm_price_return,url
+2026-10-13,JPMorgan misses profit estimates as dealmaking and bond trading weaken,negative,Weaker than expected performance and higher expense guidance could weigh on expectations,-0.0085851032,https://www.reuters.com/business/finance/jpmorgans-profit-rises-investment-banking-trading-strength-2026-10-13/
+2026-10-28,FOMC maintains policy rate target at 3.75 to 4 percent,neutral,Stable short term policy with uncertain impact on funding and loan yields,0.010452962,https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
+2026-11-16,Software bug delays JPMorgan transaction processing,negative,Operational disruption may increase service and reputational risk,-0.023050926,https://www.reuters.com/legal/transactional/downdetector-reports-outages-major-us-banks-2026-11-16/
+2026-11-17,JPMorgan announces internal successor for chief financial officer,neutral,Planned leadership transition with no direct earnings implication established,-0.024393129,https://www.sec.gov/Archives/edgar/data/19617/000001961726000407/jpmcpressrelease11172026.htm

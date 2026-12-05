@@ -1,0 +1,3 @@
+source,mark_usd,cost_basis_usd,market_value_usd,gross_pnl_usd,net_pnl_usd,gross_position_return,net_position_return,net_account_return
+Deck-reported simulator mark,334.49,94833.75,95329.65,495.9,485.9,0.005229151,0.0051231631,0.004859
+Public Nov 30 market close,322.31,94833.75,91858.35,-2975.4,-2985.4,-0.031374906,-0.031477035,-0.029854
