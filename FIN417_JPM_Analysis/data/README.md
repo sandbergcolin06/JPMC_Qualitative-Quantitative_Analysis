@@ -13,7 +13,7 @@ The default notebooks run on small, fixed, publicly sourced snapshots collected 
 
 ## Optional expanded data
 
-Run `python refresh_data.py prices` or `python refresh_data.py macro` from the repo root with internet access. Yahoo Finance through `yfinance` supplies JPM and ^GSPC from December 1, 2025 to November 30, 2026 (inclusive). FRED supplies DFF, DGS2, DGS10, T10Y2Y, CPIAUCSL, and UNRATE. FRED values are latest available vintages; the notebook uses dated BLS releases for as-of interpretation. `CPI_MoM_pct` and `CPI_YoY_pct` are derived from monthly levels, with unavailable comparisons left missing. Refresh replaces relevant cached files only; review differences before committing. No API key is required but provider availability is not guaranteed.
+Run `python refresh_data.py prices` or `python refresh_data.py macro` from the `FIN417_JPM_Analysis/` analysis directory (one level below the repository root) with internet access. Yahoo Finance through `yfinance` supplies JPM and ^GSPC from December 1, 2025 to November 30, 2026 (inclusive). FRED supplies DFF, DGS2, DGS10, T10Y2Y, CPIAUCSL, and UNRATE. FRED values are latest available vintages; the notebook uses dated BLS releases for as-of interpretation. `CPI_MoM_pct` and `CPI_YoY_pct` are derived from monthly levels, with unavailable comparisons left missing. Refresh replaces relevant cached files only; review differences before committing. No API key is required but provider availability is not guaranteed.
 
 ## Instructor files (not supplied with this task)
 
